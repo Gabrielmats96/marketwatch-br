@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-up:   #22c55e;
+  --color-down: #ef4444;
+  --color-flat: #94a3b8;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: #0f1117;
+    color: white;
+  }
+
+  /* Light mode overrides */
+  html.light body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+  html.light .bg-surface        { background-color: #f1f5f9; }
+  html.light .bg-surface-card   { background-color: #ffffff; }
+  html.light .bg-surface-muted  { background-color: #e2e8f0; }
+  html.light .border-surface-border { border-color: #cbd5e1; }
+  html.light .text-white        { color: #0f172a; }
+  html.light .text-flat         { color: #64748b; }
+
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+  /* Tabular nums for financial data */
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+}
